@@ -1,0 +1,19 @@
+:root{
+  --bg:#0f1720; --card:#0b1220; --accent:#7dd3fc; --muted:#9aa4b2; --text:#e6eef6;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071124, #071b2a);color:var(--text);margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.app{width:920px;max-width:96%;background:var(--card);border-radius:12px;padding:18px;box-shadow:0 8px 30px rgba(2,6,23,.6)}
+header h1{margin:0;font-size:20px}
+header p{margin:6px 0 16px;color:var(--muted);font-size:13px}
+.chat{height:440px;overflow:auto;padding:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:8px;border:1px solid rgba(255,255,255,0.02)}
+.msg{margin:10px 0;display:flex}
+.msg.user{justify-content:flex-end}
+.bubble{max-width:74%;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,0.03);font-size:14px;color:var(--text);}
+.msg.user .bubble{background:linear-gradient(90deg,#0369a1,#0891b2);color:white}
+.keyword{font-weight:700;color:var(--accent);margin-bottom:6px}
+.commands{white-space:pre-wrap;display:block;font-family:monospace;font-size:13px;color:#cfeefc;margin-top:6px}
+.composer{display:flex;margin-top:12px;gap:8px}
+input{flex:1;padding:10px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)}
+button{padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:#042024;font-weight:600}
+.small{font-size:12px;color:var(--muted)}
